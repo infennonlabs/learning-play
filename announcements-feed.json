@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T02:28:44Z",
+  "generatedAt": "2026-11-29T16:01:12Z",
   "games": {
     "animal_sounds": {
       "firstDeployedAt": "2026-11-14T16:07:18Z",
@@ -12,7 +12,7 @@
     },
     "home": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-28T02:28:44Z"
+      "lastDeployedAt": "2026-11-29T16:01:12Z"
     },
     "key_quest": {
       "firstDeployedAt": "2026-11-14T16:07:18Z",
@@ -168,15 +168,15 @@
     },
     "house_builder": {
       "firstDeployedAt": "2026-11-27T03:39:48Z",
-      "lastDeployedAt": "2026-11-28T02:16:08Z"
+      "lastDeployedAt": "2026-11-29T16:01:12Z"
     },
     "garage_racers": {
       "firstDeployedAt": "2026-11-27T17:32:21Z",
-      "lastDeployedAt": "2026-11-28T02:16:08Z"
+      "lastDeployedAt": "2026-11-29T16:01:12Z"
     },
     "play_pack": {
       "firstDeployedAt": "2026-11-28T02:16:08Z",
-      "lastDeployedAt": "2026-11-28T02:16:08Z"
+      "lastDeployedAt": "2026-11-29T16:01:12Z"
     }
   },
   "pins": [
