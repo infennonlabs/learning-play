@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T06:09:22Z",
+  "generatedAt": "2026-12-10T06:34:00Z",
   "games": {
     "animal_sounds": {
       "firstDeployedAt": "2026-11-14T16:07:18Z",
@@ -52,19 +52,19 @@
     },
     "math_adventures_kids": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-15T02:49:52Z"
+      "lastDeployedAt": "2026-12-10T06:34:00Z"
     },
     "measure_it": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-15T02:49:52Z"
+      "lastDeployedAt": "2026-12-10T06:34:00Z"
     },
     "paint_by_number": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-15T02:49:52Z"
+      "lastDeployedAt": "2026-12-10T06:34:00Z"
     },
     "reading_writing_kids": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-15T02:49:52Z"
+      "lastDeployedAt": "2026-12-10T06:34:00Z"
     },
     "realm_breaker": {
       "firstDeployedAt": null,
@@ -140,15 +140,15 @@
     },
     "memory_match": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-15T17:20:33Z"
+      "lastDeployedAt": "2026-12-10T06:34:00Z"
     },
     "piano_synth_demo": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-23T01:32:38Z"
+      "lastDeployedAt": "2026-12-10T06:34:00Z"
     },
     "pumpkin_carver": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-15T17:20:33Z"
+      "lastDeployedAt": "2026-12-10T06:34:00Z"
     },
     "sight_word_search": {
       "firstDeployedAt": null,
@@ -176,7 +176,7 @@
     },
     "play_pack": {
       "firstDeployedAt": "2026-11-28T02:16:08Z",
-      "lastDeployedAt": "2026-11-29T16:01:12Z"
+      "lastDeployedAt": "2026-12-10T06:34:00Z"
     },
     "puzzle_puzzle": {
       "firstDeployedAt": "2026-12-10T04:41:49Z",
