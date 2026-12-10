@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T02:03:08Z",
+  "generatedAt": "2026-12-10T04:45:41Z",
   "games": {
     "animal_sounds": {
       "firstDeployedAt": "2026-11-14T16:11:45Z",
@@ -92,7 +92,7 @@
     },
     "arcade_lab": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-15T05:07:13Z"
+      "lastDeployedAt": "2026-12-10T04:45:41Z"
     },
     "brick_builder": {
       "firstDeployedAt": null,
@@ -168,15 +168,15 @@
     },
     "puzzle_puzzle": {
       "firstDeployedAt": "2026-11-15T22:53:41Z",
-      "lastDeployedAt": "2026-11-15T22:53:41Z"
+      "lastDeployedAt": "2026-12-10T04:45:41Z"
     },
     "house_builder": {
       "firstDeployedAt": "2026-11-27T03:43:24Z",
-      "lastDeployedAt": "2026-12-10T02:03:08Z"
+      "lastDeployedAt": "2026-12-10T04:45:41Z"
     },
     "garage_racers": {
       "firstDeployedAt": "2026-11-27T17:36:32Z",
-      "lastDeployedAt": "2026-11-29T16:05:51Z"
+      "lastDeployedAt": "2026-12-10T04:45:41Z"
     },
     "play_pack": {
       "firstDeployedAt": "2026-11-28T02:20:07Z",
