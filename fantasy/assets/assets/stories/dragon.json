@@ -1,7 +1,7 @@
 {
  "id": "dragon",
  "title": "Dragon's Keep",
- "background": "backgrounds/dragon.jpg",
+ "background": "backgrounds/dragon.webp",
  "start": "start",
  "restBeat": "camp",
  "beats": {
@@ -146,7 +146,7 @@
      }
     }
    ],
-   "art": "bosses/dragon.png"
+   "art": "bosses/dragon.webp"
   },
   "quiz": {
    "art": "quest/dragon/quiz.webp",

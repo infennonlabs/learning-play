@@ -1,7 +1,7 @@
 {
   "id": "forest",
   "title": "The Enchanted Forest",
-  "background": "backgrounds/forest.jpg",
+  "background": "backgrounds/forest.webp",
   "start": "start",
   "restBeat": "camp",
   "beats": {
@@ -72,7 +72,7 @@
     },
     "treant": {
       "art": "quest/forest/treant.webp",
-      "art": "bosses/treant.png",
+      "art": "bosses/treant.webp",
       "text": {
         "1": "A big tree is asleep. It blocks the path.",
         "2": "A giant tree is asleep on the path. It is a Treant! It blocks the way.",

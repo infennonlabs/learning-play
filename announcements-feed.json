@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T06:42:40Z",
+  "generatedAt": "2026-12-10T07:05:40Z",
   "games": {
     "animal_sounds": {
       "firstDeployedAt": "2026-11-14T16:11:45Z",
@@ -68,19 +68,19 @@
     },
     "realm_breaker": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-15T02:58:21Z"
+      "lastDeployedAt": "2026-12-10T07:05:40Z"
     },
     "shape_pals": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-15T02:58:21Z"
+      "lastDeployedAt": "2026-12-10T07:05:40Z"
     },
     "slice_it": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-15T02:58:21Z"
+      "lastDeployedAt": "2026-12-10T07:05:40Z"
     },
     "trace_lab": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-23T01:39:21Z"
+      "lastDeployedAt": "2026-12-10T07:05:40Z"
     },
     "alpha_kids": {
       "firstDeployedAt": null,
@@ -152,19 +152,19 @@
     },
     "sight_word_search": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-15T17:26:08Z"
+      "lastDeployedAt": "2026-12-10T07:05:40Z"
     },
     "speak_repeat": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-15T17:26:08Z"
+      "lastDeployedAt": "2026-12-10T07:05:40Z"
     },
     "thanksgiving_kids": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-27T17:36:32Z"
+      "lastDeployedAt": "2026-12-10T07:05:40Z"
     },
     "word_blend_kids": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-15T17:26:08Z"
+      "lastDeployedAt": "2026-12-10T07:05:40Z"
     },
     "puzzle_puzzle": {
       "firstDeployedAt": "2026-11-15T22:53:41Z",

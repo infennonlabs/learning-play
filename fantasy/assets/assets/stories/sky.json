@@ -1,7 +1,7 @@
 {
  "id": "sky",
  "title": "The Wizard's Sky Tower",
- "background": "backgrounds/sky.jpg",
+ "background": "backgrounds/sky.webp",
  "start": "start",
  "restBeat": "camp",
  "beats": {
@@ -138,7 +138,7 @@
      }
     }
    ],
-   "art": "bosses/wizard.png"
+   "art": "bosses/wizard.webp"
   },
   "quiz": {
    "art": "quest/sky/quiz.webp",

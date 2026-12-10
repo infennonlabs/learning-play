@@ -1,7 +1,7 @@
 {
  "id": "frozen",
  "title": "The Frozen Citadel",
- "background": "backgrounds/frozen.jpg",
+ "background": "backgrounds/frozen.webp",
  "start": "start",
  "restBeat": "camp",
  "beats": {
@@ -142,7 +142,7 @@
      }
     }
    ],
-   "art": "bosses/yeti.png"
+   "art": "bosses/yeti.webp"
   },
   "quiz": {
    "art": "quest/frozen/quiz.webp",

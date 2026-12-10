@@ -1,7 +1,7 @@
 {
  "id": "crystal",
  "title": "The Crystal Caverns",
- "background": "backgrounds/crystal.jpg",
+ "background": "backgrounds/crystal.webp",
  "start": "start",
  "restBeat": "camp",
  "beats": {
@@ -147,7 +147,7 @@
      }
     }
    ],
-   "art": "bosses/golem.png"
+   "art": "bosses/golem.webp"
   },
   "quiz": {
    "art": "quest/crystal/quiz.webp",
