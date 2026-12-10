@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T04:45:41Z",
+  "generatedAt": "2026-12-10T05:10:03Z",
   "games": {
     "animal_sounds": {
       "firstDeployedAt": "2026-11-14T16:11:45Z",
-      "lastDeployedAt": "2026-11-23T01:39:21Z"
+      "lastDeployedAt": "2026-12-10T05:10:03Z"
     },
     "discovery_lab": {
       "firstDeployedAt": null,
@@ -20,11 +20,11 @@
     },
     "be_with_god": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-14T22:39:53Z"
+      "lastDeployedAt": "2026-12-10T05:10:03Z"
     },
     "book_fixers": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-23T01:55:06Z"
+      "lastDeployedAt": "2026-12-10T05:10:03Z"
     },
     "clockwork": {
       "firstDeployedAt": null,
@@ -84,11 +84,11 @@
     },
     "alpha_kids": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-15T05:07:13Z"
+      "lastDeployedAt": "2026-12-10T05:10:03Z"
     },
     "anatomy_kids": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-15T05:07:13Z"
+      "lastDeployedAt": "2026-12-10T05:10:03Z"
     },
     "arcade_lab": {
       "firstDeployedAt": null,
@@ -96,15 +96,15 @@
     },
     "brick_builder": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-27T03:43:24Z"
+      "lastDeployedAt": "2026-12-10T05:10:03Z"
     },
     "calendar_kids": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-15T05:07:13Z"
+      "lastDeployedAt": "2026-12-10T05:10:03Z"
     },
     "chem_kids": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-15T05:07:13Z"
+      "lastDeployedAt": "2026-12-10T05:10:03Z"
     },
     "christmas_kids": {
       "firstDeployedAt": null,
