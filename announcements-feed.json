@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T05:51:31Z",
+  "generatedAt": "2026-12-10T06:17:06Z",
   "games": {
     "animal_sounds": {
       "firstDeployedAt": "2026-11-14T16:11:45Z",
@@ -16,7 +16,7 @@
     },
     "key_quest": {
       "firstDeployedAt": "2026-11-14T16:11:45Z",
-      "lastDeployedAt": "2026-11-23T01:39:21Z"
+      "lastDeployedAt": "2026-12-10T06:17:06Z"
     },
     "be_with_god": {
       "firstDeployedAt": null,
@@ -40,15 +40,15 @@
     },
     "find_it": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-23T01:39:21Z"
+      "lastDeployedAt": "2026-12-10T06:17:06Z"
     },
     "make_change": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-14T23:21:16Z"
+      "lastDeployedAt": "2026-12-10T06:17:06Z"
     },
     "make_it": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-14T23:21:16Z"
+      "lastDeployedAt": "2026-12-10T06:17:06Z"
     },
     "math_adventures_kids": {
       "firstDeployedAt": null,
@@ -124,19 +124,19 @@
     },
     "emergency_kids": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-15T14:49:33Z"
+      "lastDeployedAt": "2026-12-10T06:17:06Z"
     },
     "farm_kids": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-15T14:49:33Z"
+      "lastDeployedAt": "2026-12-10T06:17:06Z"
     },
     "grammar_adventures_kids": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-15T23:01:51Z"
+      "lastDeployedAt": "2026-12-10T06:17:06Z"
     },
     "mahjong": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-15T14:49:33Z"
+      "lastDeployedAt": "2026-12-10T06:17:06Z"
     },
     "memory_match": {
       "firstDeployedAt": null,
