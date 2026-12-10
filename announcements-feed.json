@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T05:01:37Z",
+  "generatedAt": "2026-12-10T05:42:30Z",
   "games": {
     "animal_sounds": {
       "firstDeployedAt": "2026-11-14T16:07:18Z",
@@ -8,7 +8,7 @@
     },
     "discovery_lab": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-14T16:07:18Z"
+      "lastDeployedAt": "2026-12-10T05:42:30Z"
     },
     "home": {
       "firstDeployedAt": null,
@@ -28,15 +28,15 @@
     },
     "clockwork": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-14T23:14:07Z"
+      "lastDeployedAt": "2026-12-10T05:42:30Z"
     },
     "cooking_kids": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-14T23:14:07Z"
+      "lastDeployedAt": "2026-12-10T05:42:30Z"
     },
     "earth_lab": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-14T23:14:07Z"
+      "lastDeployedAt": "2026-12-10T05:42:30Z"
     },
     "find_it": {
       "firstDeployedAt": null,
@@ -108,19 +108,19 @@
     },
     "christmas_kids": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-27T17:32:21Z"
+      "lastDeployedAt": "2026-12-10T05:42:30Z"
     },
     "comic_kids": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-15T04:59:51Z"
+      "lastDeployedAt": "2026-12-10T05:42:30Z"
     },
     "countin_kids": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-15T14:43:14Z"
+      "lastDeployedAt": "2026-12-10T05:42:30Z"
     },
     "does_it_solve": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-11-15T14:43:14Z"
+      "lastDeployedAt": "2026-12-10T05:42:30Z"
     },
     "emergency_kids": {
       "firstDeployedAt": null,
