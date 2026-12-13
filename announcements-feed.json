@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T07:13:08Z",
+  "generatedAt": "2026-12-13T23:18:56Z",
   "games": {
     "animal_sounds": {
       "firstDeployedAt": "2026-11-14T16:07:18Z",
@@ -168,7 +168,7 @@
     },
     "house_builder": {
       "firstDeployedAt": "2026-11-27T03:39:48Z",
-      "lastDeployedAt": "2026-12-10T04:41:49Z"
+      "lastDeployedAt": "2026-12-13T23:18:56Z"
     },
     "garage_racers": {
       "firstDeployedAt": "2026-11-27T17:32:21Z",
