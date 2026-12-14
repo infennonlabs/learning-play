@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T02:52:36Z",
+  "generatedAt": "2026-12-14T03:08:18Z",
   "games": {
     "animal_sounds": {
       "firstDeployedAt": "2026-11-14T16:11:45Z",
@@ -96,7 +96,7 @@
     },
     "brick_builder": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-12-10T05:10:03Z"
+      "lastDeployedAt": "2026-12-14T03:08:18Z"
     },
     "calendar_kids": {
       "firstDeployedAt": null,
