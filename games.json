@@ -374,5 +374,13 @@
     "channelPolicy": "both",
     "stablePath": "contractions/",
     "devPath": "dev/contractions/"
+  },
+  {
+    "id": "opposites_kids",
+    "title": "Opposite Pals",
+    "slug": "opposite-pals",
+    "channelPolicy": "dev",
+    "stablePath": null,
+    "devPath": "dev/opposite-pals/"
   }
 ]
