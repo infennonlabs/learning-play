@@ -96,6 +96,14 @@
     "devPath": "dev/clockwork/"
   },
   {
+    "id": "clue_detectives",
+    "title": "Clue Detectives",
+    "slug": "detective",
+    "channelPolicy": "both",
+    "stablePath": "detective/",
+    "devPath": "dev/detective/"
+  },
+  {
     "id": "comic_kids",
     "title": "Comic Kids",
     "slug": "comicbook",
@@ -378,9 +386,9 @@
   {
     "id": "opposites_kids",
     "title": "Opposite Pals",
-    "slug": "opposite-pals",
-    "channelPolicy": "dev",
-    "stablePath": null,
-    "devPath": "dev/opposite-pals/"
+    "slug": "opposites",
+    "channelPolicy": "both",
+    "stablePath": "opposites/",
+    "devPath": "dev/opposites/"
   }
 ]
