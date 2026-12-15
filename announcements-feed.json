@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T03:08:18Z",
+  "generatedAt": "2026-12-15T02:53:26Z",
   "games": {
     "animal_sounds": {
       "firstDeployedAt": "2026-11-14T16:11:45Z",
@@ -12,7 +12,7 @@
     },
     "home": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-12-10T07:14:49Z"
+      "lastDeployedAt": "2026-12-15T02:53:26Z"
     },
     "key_quest": {
       "firstDeployedAt": "2026-11-14T16:11:45Z",
@@ -181,32 +181,40 @@
     "play_pack": {
       "firstDeployedAt": "2026-11-28T02:20:07Z",
       "lastDeployedAt": "2026-12-10T06:42:40Z"
+    },
+    "clue_detectives": {
+      "firstDeployedAt": "2026-12-15T02:53:26Z",
+      "lastDeployedAt": "2026-12-15T02:53:26Z"
+    },
+    "opposites_kids": {
+      "firstDeployedAt": "2026-12-15T02:53:26Z",
+      "lastDeployedAt": "2026-12-15T02:53:26Z"
     }
   },
   "pins": [
     {
+      "id": "download-app-store",
+      "text": "Get it on iPhone & iPad",
+      "note": "App Store",
+      "target": "store:ios",
+      "priority": 4,
+      "endsAt": "2027-01-06T06:00:00Z"
+    },
+    {
       "id": "download-google-play",
-      "text": "Download on Google Play",
-      "note": "Tap Download on any game card",
-      "target": "filter",
+      "text": "Get it on Android",
+      "note": "Google Play",
+      "target": "store:android",
       "priority": 5,
-      "endsAt": "2026-12-06"
+      "endsAt": "2027-01-06T06:00:00Z"
     },
     {
       "id": "download-amazon-appstore",
-      "text": "Download on the Amazon Appstore",
-      "note": "Tap Download on any game card, Fire tablets too",
-      "target": "filter",
+      "text": "Get it on Fire tablets",
+      "note": "Amazon",
+      "target": "store:amazon",
       "priority": 6,
-      "endsAt": "2026-12-06"
-    },
-    {
-      "id": "privacy-policy-update",
-      "text": "Privacy Policy Update",
-      "note": "Parents and guardians, please take a look",
-      "target": "filter",
-      "priority": 9,
-      "endsAt": "2026-11-27T06:00:00Z"
+      "endsAt": "2027-01-06T06:00:00Z"
     }
   ]
 }
