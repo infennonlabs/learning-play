@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T15:17:19Z",
+  "generatedAt": "2026-12-22T15:43:31Z",
   "games": {
     "animal_sounds": {
       "firstDeployedAt": "2026-11-14T16:07:18Z",
@@ -12,7 +12,11 @@
     },
     "home": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2026-12-22T15:17:19Z"
+      "lastDeployedAt": "2026-12-22T15:43:31Z",
+      "announcement": {
+        "text": "Holiday tiles coming soon",
+        "at": "2026-12-22T15:43:31Z"
+      }
     },
     "key_quest": {
       "firstDeployedAt": "2026-11-14T16:07:18Z",
