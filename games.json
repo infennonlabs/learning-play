@@ -390,5 +390,13 @@
     "channelPolicy": "both",
     "stablePath": "opposites/",
     "devPath": "dev/opposites/"
+  },
+  {
+    "id": "peek_and_find",
+    "title": "Peek & Find",
+    "slug": "peek-and-find",
+    "channelPolicy": "both",
+    "stablePath": "peek-and-find/",
+    "devPath": "dev/peek-and-find/"
   }
 ]
