@@ -24,6 +24,14 @@
     "devPath": "dev/animals/"
   },
   {
+    "id": "left_right_kids",
+    "title": "Left & Right Pals",
+    "slug": "left-from-right",
+    "channelPolicy": "both",
+    "stablePath": "left-from-right/",
+    "devPath": "dev/left-from-right/"
+  },
+  {
     "id": "arcade_lab",
     "title": "Arcade Lab",
     "slug": "arcade",
@@ -398,5 +406,13 @@
     "channelPolicy": "both",
     "stablePath": "peek-and-find/",
     "devPath": "dev/peek-and-find/"
+  },
+  {
+    "id": "story_studio",
+    "title": "Story Studio",
+    "slug": "story-creator",
+    "channelPolicy": "both",
+    "stablePath": "story-creator/",
+    "devPath": "dev/story-creator/"
   }
 ]

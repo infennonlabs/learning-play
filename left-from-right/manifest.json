@@ -1,0 +1,35 @@
+{
+    "name": "Left & Right Pals",
+    "short_name": "Left & Right Pals",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#5BBEF7",
+    "theme_color": "#5BBEF7",
+    "description": "Learn left and right hands and feet with fun interactions",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
