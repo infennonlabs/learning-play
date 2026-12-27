@@ -406,5 +406,13 @@
     "channelPolicy": "both",
     "stablePath": "peek-and-find/",
     "devPath": "dev/peek-and-find/"
+  },
+  {
+    "id": "story_studio",
+    "title": "Story Studio",
+    "slug": "story-creator",
+    "channelPolicy": "both",
+    "stablePath": "story-creator/",
+    "devPath": "dev/story-creator/"
   }
 ]
