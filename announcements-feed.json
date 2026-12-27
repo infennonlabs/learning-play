@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T20:36:46Z",
+  "generatedAt": "2026-12-27T21:48:45Z",
   "games": {
     "animal_sounds": {
       "firstDeployedAt": "2026-11-14T16:07:18Z",
@@ -208,7 +208,7 @@
     },
     "story_studio": {
       "firstDeployedAt": "2026-12-27T03:50:39Z",
-      "lastDeployedAt": "2026-12-27T20:36:46Z"
+      "lastDeployedAt": "2026-12-27T21:48:45Z"
     }
   },
   "pins": [
