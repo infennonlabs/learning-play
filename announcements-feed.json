@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T00:42:06Z",
+  "generatedAt": "2027-01-01T03:15:19Z",
   "games": {
     "animal_sounds": {
       "firstDeployedAt": "2026-11-14T16:11:45Z",
@@ -12,7 +12,7 @@
     },
     "home": {
       "firstDeployedAt": null,
-      "lastDeployedAt": "2027-01-01T00:42:06Z",
+      "lastDeployedAt": "2027-01-01T03:15:19Z",
       "announcement": {
         "text": "Holiday tiles coming soon",
         "at": "2026-12-22T15:45:03Z"
@@ -213,6 +213,10 @@
     "cursive_lab": {
       "firstDeployedAt": "2027-01-01T00:42:06Z",
       "lastDeployedAt": "2027-01-01T00:42:06Z"
+    },
+    "wash_pals": {
+      "firstDeployedAt": "2027-01-01T03:15:19Z",
+      "lastDeployedAt": "2027-01-01T03:15:19Z"
     }
   },
   "pins": [
