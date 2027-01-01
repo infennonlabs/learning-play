@@ -414,5 +414,13 @@
     "channelPolicy": "both",
     "stablePath": "story-creator/",
     "devPath": "dev/story-creator/"
+  },
+  {
+    "id": "cursive_lab",
+    "title": "Cursive Lab",
+    "slug": "cursive",
+    "channelPolicy": "both",
+    "stablePath": "cursive/",
+    "devPath": "dev/cursive/"
   }
 ]
