@@ -422,5 +422,13 @@
     "channelPolicy": "both",
     "stablePath": "cursive/",
     "devPath": "dev/cursive/"
+  },
+  {
+    "id": "wash_pals",
+    "title": "Scrub Club",
+    "slug": "germs",
+    "channelPolicy": "both",
+    "stablePath": "germs/",
+    "devPath": "dev/germs/"
   }
 ]
